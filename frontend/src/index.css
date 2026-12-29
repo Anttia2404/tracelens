@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow", system-ui, -apple-system, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #fafbfc;
+    color: #3b4856;
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Signature UXFlowcharts light architectural blueprint graph paper */
+.blueprint-paper {
+  background-color: #fafbfc;
+  background-image:
+    linear-gradient(to right, rgba(75, 89, 102, 0.055) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(75, 89, 102, 0.055) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.ux-card {
+  background: #ffffff;
+  border: 1px solid #dde3ea;
+  box-shadow: 0 2px 8px rgba(59, 72, 86, 0.055);
+}
+
+.ux-card-dark {
+  background: #4b5966;
+  border: 1px solid #3f4c58;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(59, 72, 86, 0.14);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f4f8;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd2d9;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f39221;
+}
